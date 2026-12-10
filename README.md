@@ -1,2 +1,7 @@
 # cloud-lab-kindrat
-Lab 11: Gemini Notebook, Google Colab and GitHub - mobile app sessions analysis (variant 5)
+
+Навчальний проєкт: лабораторна робота 11 «Gemini Notebook, Google Colab і GitHub» (варіант 5 — користувачі мобільного застосунку).
+
+**Автор:** Кіндрат Влад, група ІПЗ-2x
+
+**Мета:** опанувати роботу з AI-джерелами, Colab та GitHub.
